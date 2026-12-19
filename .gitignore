@@ -1,0 +1,14 @@
+# Stop commiting textures
+
+# Cache directory
+Cache/
+
+# Textures
+PluginData/*
+*.dds
+*.png
+
+# Temp textures
+*.xcf
+*.tga
+*.png
