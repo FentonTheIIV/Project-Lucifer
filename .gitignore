@@ -12,3 +12,4 @@ PluginData/*
 *.xcf
 *.tga
 *.png
+*.truecolor
