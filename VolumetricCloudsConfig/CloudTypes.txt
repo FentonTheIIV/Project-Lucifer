@@ -1,0 +1,52 @@
+			Item	
+				{
+					typeName = fluff
+					minAltitude = 1750
+					maxAltitude = 4450
+					interpolateCloudHeights = true
+					density = 0.010
+					baseNoiseTiling = 2300
+					ambientVolume = 2
+					dropletsDensity = 0.2
+					noiseEdgeHardness = 30.9
+					coverageCurve
+					{
+						key = 0.000000 0.201429 0.000000 -0.021978
+						key = 0.167500 0.310000 1.753247 -0.857143
+						key = 0.296667 0.427143 0.421546 -0.511727
+						key = 0.395000 0.417143 0.601504 -0.545455
+						key = 0.611667 0.241429 -0.726392 -0.712430
+						key = 0.774167 0.150000 0.000000 0.000000
+					}
+					densityCurve
+					{
+						key = 0 0 1 1
+						key = 1 1 1 1
+					}
+
+
+
+
+			Item
+				{
+					typeName = tower
+					minAltitude = 1750
+					maxAltitude = 6450
+					interpolateCloudHeights = true
+					density = 0.012
+					baseNoiseTiling = 2300
+					ambientVolume = 2
+					dropletsDensity = 0.2
+					noiseEdgeHardness = 10.97
+					coverageCurve
+					{
+						key = 0.042500 0.102857 0.000000 0.000000
+						key = 0.165000 0.722857 3.032967 0.000000
+						key = 0.239167 0.727143 0.000000 -7.800000
+					}
+					densityCurve
+					{
+						key = 0 0 1 1
+						key = 1 1 1 1
+					}
+				}

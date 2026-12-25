@@ -1,3 +1,4 @@
+@ -1,73 +0,0 @@
 
 # Project Lucifer
 [![Discord](https://img.shields.io/badge/JOIN-DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/N3fjktdbPD)

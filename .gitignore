@@ -1,4 +1,4 @@
-# Stop commiting textures
+# Stop commiting textures stolen from tmf :p
 
 # Cache directory
 Cache/
@@ -12,3 +12,4 @@ PluginData/*
 *.xcf
 *.tga
 *.png
+*.truecolor
